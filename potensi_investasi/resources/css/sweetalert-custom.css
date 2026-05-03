@@ -1,0 +1,214 @@
+/* Custom SweetAlert2 Styling */
+
+/* Custom SweetAlert container */
+.swal2-popup {
+    border-radius: 16px !important;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25) !important;
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    position: relative !important;
+}
+
+/* Fix icon container positioning */
+.swal2-icon {
+    position: relative !important;
+    box-sizing: border-box !important;
+    justify-content: center !important;
+    width: 80px !important;
+    height: 80px !important;
+    margin: 20px auto 30px !important;
+    border: none !important;
+}
+
+/* Custom title styling */
+.swal2-title {
+    font-size: 1.5rem !important;
+    font-weight: 700 !important;
+    color: #1e293b !important;
+    margin-bottom: 0.5rem !important;
+}
+
+/* Custom text styling */
+.swal2-html-container {
+    font-size: 1rem !important;
+    color: #64748b !important;
+    line-height: 1.6 !important;
+    margin: 1rem 0 !important;
+}
+
+/* Success icon customization - Simplified */
+.swal2-success {
+    border-color: #10b981 !important;
+    color: #10b981 !important;
+}
+
+.swal2-success .swal2-success-ring {
+    border-color: #10b981 !important;
+}
+
+.swal2-success .swal2-success-fix {
+    background-color: #10b981 !important;
+}
+
+.swal2-success [class^="swal2-success-line"] {
+    background-color: #10b981 !important;
+}
+
+/* Custom success icon class */
+.swal-success-icon {
+    border-color: #10b981 !important;
+}
+
+.swal-success-icon .swal2-success-ring {
+    border-color: #10b981 !important;
+}
+
+.swal-success-icon .swal2-success-fix {
+    background-color: #10b981 !important;
+}
+
+.swal-success-icon [class^="swal2-success-line"] {
+    background-color: #10b981 !important;
+}
+
+/* Error icon customization */
+.swal2-error .swal2-x-mark-line-left,
+.swal2-error .swal2-x-mark-line-right {
+    background-color: #ef4444 !important;
+}
+
+/* Custom button styling */
+.swal2-confirm {
+    border-radius: 8px !important;
+    padding: 0.75rem 1.5rem !important;
+    font-weight: 600 !important;
+    font-size: 0.875rem !important;
+    transition: all 0.2s ease !important;
+}
+
+.swal2-confirm:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Timer progress bar */
+.swal2-timer-progress-bar {
+    background: linear-gradient(90deg, #0ea5e9, #0284c7) !important;
+    height: 4px !important;
+}
+
+/* Custom backdrop */
+.swal2-backdrop-show {
+    background: rgba(0, 0, 0, 0.4) !important;
+    backdrop-filter: blur(4px) !important;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .swal2-popup {
+        width: 90% !important;
+        margin: 0 5% !important;
+    }
+    
+    .swal2-title {
+        font-size: 1.25rem !important;
+    }
+    
+    .swal2-html-container {
+        font-size: 0.875rem !important;
+    }
+}
+
+/* Custom success popup styling */
+.swal-success-popup {
+    border: 2px solid #10b981 !important;
+    background: linear-gradient(135deg, #ffffff 0%, #f0fdf4 100%) !important;
+}
+
+.swal-success-title {
+    color: #059669 !important;
+    text-shadow: 0 1px 2px rgba(16, 185, 129, 0.1) !important;
+}
+
+.swal-success-button {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+    border: none !important;
+    box-shadow: 0 4px 14px 0 rgba(16, 185, 129, 0.39) !important;
+}
+
+.swal-success-button:hover {
+    background: linear-gradient(135deg, #059669 0%, #047857 100%) !important;
+    box-shadow: 0 6px 20px 0 rgba(16, 185, 129, 0.5) !important;
+}
+
+/* Custom error popup styling */
+.swal-error-popup {
+    border: 2px solid #ef4444 !important;
+    background: linear-gradient(135deg, #ffffff 0%, #fef2f2 100%) !important;
+}
+
+.swal-error-title {
+    color: #dc2626 !important;
+    text-shadow: 0 1px 2px rgba(239, 68, 68, 0.1) !important;
+}
+
+.swal-error-button {
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%) !important;
+    border: none !important;
+    box-shadow: 0 4px 14px 0 rgba(239, 68, 68, 0.39) !important;
+}
+
+.swal-error-button:hover {
+    background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%) !important;
+    box-shadow: 0 6px 20px 0 rgba(239, 68, 68, 0.5) !important;
+}
+
+/* Animation enhancements */
+.swal2-show {
+    animation: swal2-show 0.3s ease-out !important;
+}
+
+.swal2-hide {
+    animation: swal2-hide 0.15s ease-in !important;
+}
+
+@keyframes swal2-show {
+    0% {
+        transform: scale(0.7) translateY(-20px);
+        opacity: 0;
+    }
+    45% {
+        transform: scale(1.05) translateY(0);
+        opacity: 1;
+    }
+    80% {
+        transform: scale(0.95);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes swal2-hide {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(0.5) translateY(-20px);
+        opacity: 0;
+    }
+}
+
+/* Loading state animation */
+@keyframes pulse-success {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(16, 185, 129, 0);
+    }
+}
+
+.swal-success-button {
+    animation: pulse-success 2s infinite;
+}

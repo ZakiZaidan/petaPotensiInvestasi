@@ -1,0 +1,58 @@
+/* Mobile-specific styles for chatbot */
+
+/* Ensure proper viewport handling on mobile */
+@media (max-width: 640px) {
+  /* Prevent zoom on input focus for iOS */
+  input[type="text"] {
+    font-size: 16px !important;
+  }
+  
+  /* Better touch targets */
+  button {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  
+  /* Smooth scrolling for message area */
+  .chatbot-messages {
+    -webkit-overflow-scrolling: touch;
+    scroll-behavior: smooth;
+  }
+  
+  /* Safe area handling for devices with notches */
+  .chatbot-mobile {
+    padding-bottom: env(safe-area-inset-bottom);
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+}
+
+/* iOS specific fixes */
+@supports (-webkit-touch-callout: none) {
+  .chatbot-input {
+    /* Prevent iOS zoom on focus */
+    transform: translateZ(0);
+  }
+}
+
+/* Android specific fixes */
+@media screen and (max-width: 640px) and (orientation: portrait) {
+  .chatbot-window {
+    /* Better height calculation for Android keyboards */
+    height: calc(100vh - 2rem);
+    max-height: calc(100vh - 2rem);
+  }
+}
+
+/* Landscape orientation adjustments */
+@media screen and (max-width: 640px) and (orientation: landscape) {
+  .chatbot-window {
+    height: calc(100vh - 1rem);
+    max-height: calc(100vh - 1rem);
+  }
+  
+  .chatbot-messages {
+    /* Reduce padding in landscape */
+    padding: 0.75rem;
+  }
+}

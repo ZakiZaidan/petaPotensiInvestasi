@@ -1,0 +1,219 @@
+{
+    "navbar": {
+        "home": "Beranda",
+        "profile": "Profil Daerah",
+        "opportunities": "Peluang Investasi",
+        "infrastructure": "Infrastruktur",
+        "regulations": "Regulasi",
+        "contact": "Kontak Kami"
+    },
+    "topbar": {
+        "phone": "0542 - 8512311",
+        "email": "dpmpt@balikpapan.go.id",
+        "language": "Indonesia"
+    },
+    "home": {
+        "hero": {
+            "badge": "Gerbang IKN",
+            "title": "Investasi di Balikpapan",
+            "subtitle": "Kota Strategis Menuju Ibu Kota Nusantara",
+            "description": "Temukan peluang investasi terbaik di Balikpapan, gerbang menuju Ibu Kota Nusantara. Infrastruktur modern, regulasi mendukung, dan lokasi strategis.",
+            "exploreButton": "Jelajahi Peluang Investasi",
+            "contactButton": "Hubungi Kami"
+        },
+        "stats": {
+            "population": "Populasi",
+            "area": "Luas Wilayah",
+            "districts": "Kecamatan",
+            "gdp": "PDRB",
+            "growth": "Pertumbuhan Ekonomi"
+        },
+        "quickAccess": {
+            "title": "Akses Cepat",
+            "profileTitle": "Profil Daerah",
+            "profileDesc": "Informasi lengkap tentang Kota Balikpapan",
+            "opportunitiesTitle": "Peluang Investasi",
+            "opportunitiesDesc": "Proyek dan sektor potensial",
+            "infrastructureTitle": "Infrastruktur",
+            "infrastructureDesc": "Fasilitas pendukung investasi",
+            "regulationsTitle": "Regulasi",
+            "regulationsDesc": "Peraturan dan perizinan"
+        },
+        "infrastructure": {
+            "title": "Infrastruktur Pendukung",
+            "subtitle": "Fasilitas lengkap untuk mendukung investasi Anda",
+            "airport": "Bandara",
+            "hotel": "Hotel",
+            "tourism": "Pariwisata",
+            "port": "Pelabuhan",
+            "education": "Pendidikan",
+            "hospital": "Rumah Sakit"
+        },
+        "opportunities": {
+            "title": "Peluang Investasi Unggulan",
+            "subtitle": "Proyek strategis dengan potensi tinggi",
+            "viewAll": "Lihat Semua Peluang",
+            "investmentValue": "Nilai Investasi",
+            "location": "Lokasi"
+        }
+    },
+    "profile": {
+        "hero": {
+            "title": "Kota Balikpapan",
+            "subtitle": "Kota Minyak yang Berkembang Menjadi Pusat Ekonomi Kalimantan Timur",
+            "population": "Populasi",
+            "area": "Luas Wilayah",
+            "districts": "Kecamatan"
+        },
+        "geography": {
+            "title": "Geografi & Demografi",
+            "populationDensity": "Kepadatan Penduduk",
+            "perKm2": "per km²"
+        },
+        "districts": {
+            "title": "Kecamatan di Balikpapan",
+            "population": "Populasi",
+            "area": "Luas"
+        },
+        "infrastructure": {
+            "title": "Infrastruktur"
+        },
+        "economy": {
+            "title": "Statistik Ekonomi"
+        },
+        "investment": {
+            "title": "Potensi Investasi",
+            "subtitle": "Sektor-sektor unggulan untuk investasi di Balikpapan"
+        },
+        "cta": {
+            "title": "Tertarik Berinvestasi di Balikpapan?",
+            "subtitle": "Jelajahi peluang investasi dan infrastruktur yang tersedia",
+            "opportunitiesButton": "Lihat Peluang Investasi",
+            "mapButton": "Jelajahi Peta Interaktif"
+        }
+    },
+    "opportunities": {
+        "title": "Peluang Investasi",
+        "subtitle": "Proyek & Lokasi Strategis",
+        "filters": {
+            "sector": "Sektor",
+            "allSectors": "Semua Sektor",
+            "status": "Status",
+            "allStatus": "Semua Status",
+            "showing": "Menampilkan",
+            "of": "dari",
+            "opportunities": "peluang"
+        },
+        "sectors": {
+            "tourism": "Pariwisata",
+            "industry": "Industri",
+            "trade": "Perdagangan",
+            "services": "Jasa",
+            "property": "Properti",
+            "infrastructure": "Infrastruktur"
+        },
+        "status": {
+            "available": "Tersedia",
+            "inProgress": "Dalam Proses",
+            "realized": "Terealisasi"
+        },
+        "card": {
+            "area": "Luas",
+            "investmentValue": "Nilai Investasi",
+            "viewMap": "Lihat Peta"
+        },
+        "empty": "Tidak ada peluang investasi dengan filter ini"
+    },
+    "infrastructure": {
+        "title": "Infrastruktur",
+        "subtitle": "Data fasilitas Balikpapan",
+        "all": "Semua",
+        "airport": "Bandara",
+        "hotel": "Hotel",
+        "tourism": "Pariwisata",
+        "port": "Pelabuhan",
+        "education": "Pendidikan",
+        "hospital": "Rumah Sakit",
+        "viewMap": "Lihat di Peta",
+        "empty": "Tidak ada data infrastruktur"
+    },
+    "regulations": {
+        "title": "Regulasi & Perizinan",
+        "subtitle": "Peraturan Investasi Balikpapan",
+        "search": "Cari Regulasi",
+        "searchPlaceholder": "Cari berdasarkan nomor atau judul...",
+        "type": "Jenis",
+        "allTypes": "Semua Jenis",
+        "types": {
+            "perda": "Peraturan Daerah",
+            "perwali": "Peraturan Walikota",
+            "sk": "Surat Keputusan",
+            "sop": "SOP"
+        },
+        "download": "Unduh PDF",
+        "viewDetail": "Lihat Detail",
+        "empty": "Tidak ada regulasi ditemukan",
+        "links": {
+            "title": "Tautan Perizinan",
+            "oss": "OSS (Online Single Submission)",
+            "spontan": "SPONTAN Balikpapan",
+            "simbg": "SIM-BG",
+            "imtn": "IMTN"
+        }
+    },
+    "contact": {
+        "title": "Kontak Kami",
+        "subtitle": "Hubungi DPMPTSP Balikpapan",
+        "info": {
+            "title": "Informasi Kontak",
+            "office": "DPMPTSP Kota Balikpapan",
+            "fullName": "Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu",
+            "address": "Alamat",
+            "addressDetail": "Jl. Ruhui Rahayu I No. 9, Gunung Bahagia",
+            "city": "Balikpapan Selatan, Kota Balikpapan",
+            "province": "Kalimantan Timur 76114",
+            "phone": "Telepon",
+            "email": "Email",
+            "hours": "Jam Operasional",
+            "weekdays": "Senin - Jumat: 08:00 - 16:00 WITA",
+            "weekend": "Sabtu - Minggu: Tutup"
+        },
+        "social": "Media Sosial",
+        "form": {
+            "title": "Kirim Pesan",
+            "name": "Nama Lengkap",
+            "email": "Email",
+            "subject": "Subjek",
+            "message": "Pesan",
+            "send": "Kirim Pesan",
+            "sending": "Mengirim...",
+            "success": "Pesan Terkirim!",
+            "successMessage": "Terima kasih telah menghubungi kami.",
+            "successMessage2": "Kami akan segera merespons pesan Anda.",
+            "sendAnother": "Kirim pesan lain"
+        }
+    },
+    "footer": {
+        "office": "DPMPTSP Kota Balikpapan",
+        "department": "Dinas Penanaman Modal dan PTSP",
+        "address": "Jl. Ruhui Rahayu I No. 9, Gunung Bahagia",
+        "city": "Balikpapan Selatan, Kota Balikpapan",
+        "province": "Kalimantan Timur 76114",
+        "links": "Tautan Terkait",
+        "contact": "Kontak",
+        "copyright": "© 2025 DPMPTSP Kota Balikpapan. All rights reserved."
+    },
+    "common": {
+        "readMore": "Baca Selengkapnya",
+        "viewMap": "Lihat di Peta",
+        "download": "Unduh",
+        "search": "Cari",
+        "filter": "Filter",
+        "close": "Tutup",
+        "back": "Kembali",
+        "next": "Selanjutnya",
+        "previous": "Sebelumnya",
+        "loading": "Memuat...",
+        "noData": "Tidak ada data"
+    }
+}

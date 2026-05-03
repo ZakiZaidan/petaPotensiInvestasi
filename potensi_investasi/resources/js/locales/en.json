@@ -1,0 +1,219 @@
+{
+    "navbar": {
+        "home": "Home",
+        "profile": "Regional Profile",
+        "opportunities": "Investment Opportunities",
+        "infrastructure": "Infrastructure",
+        "regulations": "Regulations",
+        "contact": "Contact Us"
+    },
+    "topbar": {
+        "phone": "0542 - 8512311",
+        "email": "dpmpt@balikpapan.go.id",
+        "language": "English"
+    },
+    "home": {
+        "hero": {
+            "badge": "Gateway to IKN",
+            "title": "Invest in Balikpapan",
+            "subtitle": "Strategic City Towards the Nusantara Capital",
+            "description": "Discover the best investment opportunities in Balikpapan, the gateway to the Nusantara Capital. Modern infrastructure, supportive regulations, and strategic location.",
+            "exploreButton": "Explore Investment Opportunities",
+            "contactButton": "Contact Us"
+        },
+        "stats": {
+            "population": "Population",
+            "area": "Area",
+            "districts": "Districts",
+            "gdp": "GRDP",
+            "growth": "Economic Growth"
+        },
+        "quickAccess": {
+            "title": "Quick Access",
+            "profileTitle": "Regional Profile",
+            "profileDesc": "Complete information about Balikpapan City",
+            "opportunitiesTitle": "Investment Opportunities",
+            "opportunitiesDesc": "Potential projects and sectors",
+            "infrastructureTitle": "Infrastructure",
+            "infrastructureDesc": "Investment supporting facilities",
+            "regulationsTitle": "Regulations",
+            "regulationsDesc": "Regulations and licensing"
+        },
+        "infrastructure": {
+            "title": "Supporting Infrastructure",
+            "subtitle": "Complete facilities to support your investment",
+            "airport": "Airport",
+            "hotel": "Hotels",
+            "tourism": "Tourism",
+            "port": "Port",
+            "education": "Education",
+            "hospital": "Hospitals"
+        },
+        "opportunities": {
+            "title": "Featured Investment Opportunities",
+            "subtitle": "Strategic projects with high potential",
+            "viewAll": "View All Opportunities",
+            "investmentValue": "Investment Value",
+            "location": "Location"
+        }
+    },
+    "profile": {
+        "hero": {
+            "title": "Balikpapan City",
+            "subtitle": "Oil City Developing into the Economic Center of East Kalimantan",
+            "population": "Population",
+            "area": "Area",
+            "districts": "Districts"
+        },
+        "geography": {
+            "title": "Geography & Demographics",
+            "populationDensity": "Population Density",
+            "perKm2": "per km²"
+        },
+        "districts": {
+            "title": "Districts in Balikpapan",
+            "population": "Population",
+            "area": "Area"
+        },
+        "infrastructure": {
+            "title": "Infrastructure"
+        },
+        "economy": {
+            "title": "Economic Statistics"
+        },
+        "investment": {
+            "title": "Investment Potential",
+            "subtitle": "Leading sectors for investment in Balikpapan"
+        },
+        "cta": {
+            "title": "Interested in Investing in Balikpapan?",
+            "subtitle": "Explore available investment opportunities and infrastructure",
+            "opportunitiesButton": "View Investment Opportunities",
+            "mapButton": "Explore Interactive Map"
+        }
+    },
+    "opportunities": {
+        "title": "Investment Opportunities",
+        "subtitle": "Projects & Strategic Locations",
+        "filters": {
+            "sector": "Sector",
+            "allSectors": "All Sectors",
+            "status": "Status",
+            "allStatus": "All Status",
+            "showing": "Showing",
+            "of": "of",
+            "opportunities": "opportunities"
+        },
+        "sectors": {
+            "tourism": "Tourism",
+            "industry": "Industry",
+            "trade": "Trade",
+            "services": "Services",
+            "property": "Property",
+            "infrastructure": "Infrastructure"
+        },
+        "status": {
+            "available": "Available",
+            "inProgress": "In Progress",
+            "realized": "Realized"
+        },
+        "card": {
+            "area": "Area",
+            "investmentValue": "Investment Value",
+            "viewMap": "View Map"
+        },
+        "empty": "No investment opportunities with this filter"
+    },
+    "infrastructure": {
+        "title": "Infrastructure",
+        "subtitle": "Balikpapan facilities data",
+        "all": "All",
+        "airport": "Airport",
+        "hotel": "Hotels",
+        "tourism": "Tourism",
+        "port": "Port",
+        "education": "Education",
+        "hospital": "Hospitals",
+        "viewMap": "View on Map",
+        "empty": "No infrastructure data"
+    },
+    "regulations": {
+        "title": "Regulations & Licensing",
+        "subtitle": "Balikpapan Investment Regulations",
+        "search": "Search Regulations",
+        "searchPlaceholder": "Search by number or title...",
+        "type": "Type",
+        "allTypes": "All Types",
+        "types": {
+            "perda": "Regional Regulation",
+            "perwali": "Mayor Regulation",
+            "sk": "Decree",
+            "sop": "SOP"
+        },
+        "download": "Download PDF",
+        "viewDetail": "View Details",
+        "empty": "No regulations found",
+        "links": {
+            "title": "Licensing Links",
+            "oss": "OSS (Online Single Submission)",
+            "spontan": "SPONTAN Balikpapan",
+            "simbg": "SIM-BG",
+            "imtn": "IMTN"
+        }
+    },
+    "contact": {
+        "title": "Contact Us",
+        "subtitle": "Contact DPMPTSP Balikpapan",
+        "info": {
+            "title": "Contact Information",
+            "office": "DPMPTSP Balikpapan City",
+            "fullName": "Investment and One-Stop Integrated Service Office",
+            "address": "Address",
+            "addressDetail": "Jl. Ruhui Rahayu I No. 9, Gunung Bahagia",
+            "city": "South Balikpapan, Balikpapan City",
+            "province": "East Kalimantan 76114",
+            "phone": "Phone",
+            "email": "Email",
+            "hours": "Operating Hours",
+            "weekdays": "Monday - Friday: 08:00 - 16:00 WITA",
+            "weekend": "Saturday - Sunday: Closed"
+        },
+        "social": "Social Media",
+        "form": {
+            "title": "Send Message",
+            "name": "Full Name",
+            "email": "Email",
+            "subject": "Subject",
+            "message": "Message",
+            "send": "Send Message",
+            "sending": "Sending...",
+            "success": "Message Sent!",
+            "successMessage": "Thank you for contacting us.",
+            "successMessage2": "We will respond to your message shortly.",
+            "sendAnother": "Send another message"
+        }
+    },
+    "footer": {
+        "office": "DPMPTSP Balikpapan City",
+        "department": "Investment and One-Stop Service Office",
+        "address": "Jl. Ruhui Rahayu I No. 9, Gunung Bahagia",
+        "city": "South Balikpapan, Balikpapan City",
+        "province": "East Kalimantan 76114",
+        "links": "Related Links",
+        "contact": "Contact",
+        "copyright": "© 2025 DPMPTSP Balikpapan City. All rights reserved."
+    },
+    "common": {
+        "readMore": "Read More",
+        "viewMap": "View on Map",
+        "download": "Download",
+        "search": "Search",
+        "filter": "Filter",
+        "close": "Close",
+        "back": "Back",
+        "next": "Next",
+        "previous": "Previous",
+        "loading": "Loading...",
+        "noData": "No data"
+    }
+}
